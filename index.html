@@ -704,9 +704,9 @@ function buildScene(){
     box3(x, y, 0, w, d, 1.32, { top:'#2B2F35', front:'#1D2126', side:'#171A1F' }, { shadow:false });
     const f = planeGroup([x+w+.004, y+d-.03, 1.16], [x+w+.004, y+.03, 1.16], [x+w+.004, y+d-.03, .24]);
     t2d(f,'rect',{x:0,y:0,width:1,height:1,rx:.04,fill:'#0B0E12'});
-    t2d(f,'text',{x:.5,y:.20,'font-size':.13,'text-anchor':'middle',fill:'#9AA3AD','font-weight':700}).textContent = 'MODEL Y';
-    t2d(f,'text',{x:.5,y:.45,'font-size':.105,'text-anchor':'middle',fill:'#7FD8C6'}).textContent = '배터리 —';
-    t2d(f,'text',{x:.5,y:.63,'font-size':.105,'text-anchor':'middle',fill:'#7FD8C6'}).textContent = '실내 —';
+    t2d(f,'text',{x:.5,y:.20,'font-size':.13,'text-anchor':'middle',fill:'#9AA3AD','font-weight':700}).textContent = 'EV';
+    t2d(f,'text',{x:.5,y:.45,'font-size':.105,'text-anchor':'middle',fill:'#7FD8C6'}).textContent = 'BATTERY —';
+    t2d(f,'text',{x:.5,y:.63,'font-size':.105,'text-anchor':'middle',fill:'#7FD8C6'}).textContent = 'CABIN —';
     t2d(f,'text',{x:.5,y:.86,'font-size':.085,'text-anchor':'middle',fill:'#C9A24B'}).textContent = '연결 대기';
   }
 
@@ -724,7 +724,7 @@ function buildScene(){
   fatBike(7.02, 4.62, 'y');
 
   /* 도비 책상 — 예전 라운지 자리(중앙 하단), 김비서 책상과 적당히 떨어져 나란히 */
-  workDesk(4.95, 7.05, 2.10, 0.95, { monitor:'right', tag:'dobby@mac', accent:'#5FD3BD' });
+  workDesk(4.95, 7.05, 2.10, 0.95, { monitor:'right', tag:'local agent', accent:'#5FD3BD' });
   workDesk(9.35, 7.05, 2.10, 0.95, { monitor:'left',  tag:'김비서·비서실', accent:'#FF7A63', seat:0.55 });
   /* 도비가 떠난 왼쪽 앞쪽(차 바로 앞)은 라운지로 — 차 뒤가 시원해진다 */
   lounge(0.42, 6.02);
