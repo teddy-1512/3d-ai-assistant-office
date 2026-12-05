@@ -1138,37 +1138,14 @@ function buildScene(){
     t2d(g, 'path', { d:'M.12,.02 L.28,.02 L.40,.98 L.02,.98 Z', fill:'#DCEFFF', opacity:.07 });
     t2d(g, 'path', { d:'M.60,.02 L.76,.02 L.94,.98 L.56,.98 Z', fill:'#DCEFFF', opacity:.07 });
     const GR = { stroke:'#9AA3AE', 'stroke-width':.005 };
-    /* 탄색 불펍 소총 */
-    t2d(g, 'path', { d:'M.50,.235 L.86,.200 L.905,.204 L.915,.272 L.888,.286 L.858,.262 L.800,.272 L.720,.286 L.600,.298 L.558,.292 Z',
-      fill:'#C9B58D', stroke:'#F2E7CB', 'stroke-width':.007 });
-    t2d(g, 'rect', { x:.562, y:.292, width:.050, height:.098, rx:.012, fill:'#B8A379', stroke:'#EFE3C6', 'stroke-width':.004 });
-    t2d(g, 'rect', { x:.690, y:.283, width:.070, height:.066, rx:.008, fill:'#B8A379', stroke:'#EFE3C6', 'stroke-width':.004 });
-    t2d(g, 'rect', { x:.608, y:.246, width:.204, height:.015, rx:.004, fill:'#2E3238' });
-    t2d(g, 'circle', { cx:.878, cy:.238, r:.014, fill:'#6E6047', stroke:'#EFE3C6', 'stroke-width':.004 });
-    t2d(g, 'rect', { x:.905, y:.214, width:.012, height:.052, rx:.006, fill:'#8A7A5C', stroke:'#EFE3C6', 'stroke-width':.003 });
-    /* 검정 M4 + 스코프 */
-    t2d(g, 'path', { d:'M.24,.430 L.545,.398 L.560,.402 L.562,.452 L.520,.470 L.470,.462 L.400,.474 L.300,.486 L.250,.480 Z',
-      fill:'#25272D', ...GR });
-    t2d(g, 'rect', { x:.300, y:.470, width:.045, height:.086, rx:.010, fill:'#1E2026', ...GR });
-    t2d(g, 'rect', { x:.400, y:.462, width:.060, height:.078, rx:.008, fill:'#22242A', ...GR });
-    t2d(g, 'rect', { x:.360, y:.404, width:.120, height:.030, rx:.014, fill:'#1A1C21', ...GR });
-    t2d(g, 'rect', { x:.243, y:.418, width:.024, height:.030, rx:.004, fill:'#E4762F', stroke:'#FFC08A', 'stroke-width':.004 });
-    t2d(g, 'rect', { x:.548, y:.408, width:.050, height:.040, rx:.008, fill:'#1E2026', ...GR });
-    /* 전자 과녁 */
-    const tg = { cx:.175, cy:.700 };
-    t2d(g, 'circle', { cx:tg.cx, cy:tg.cy, r:.086, fill:'#14161A', stroke:'#D9C25A', 'stroke-width':.010 });
-    t2d(g, 'circle', { cx:tg.cx, cy:tg.cy, r:.066, fill:'#D9C25A' });
-    t2d(g, 'circle', { cx:tg.cx, cy:tg.cy, r:.046, fill:'#14161A' });
-    t2d(g, 'circle', { cx:tg.cx, cy:tg.cy, r:.026, fill:'#D9C25A' });
-    t2d(g, 'circle', { cx:tg.cx-.006, cy:tg.cy-.004, r:.010, fill:'#D2453A' });
-    t2d(g, 'circle', { cx:tg.cx+.040, cy:tg.cy-.030, r:.008, fill:'#D2453A' });
-    /* 권총 2정 */
-    t2d(g, 'path', { d:'M.330,.640 L.430,.632 L.432,.664 L.398,.668 L.392,.722 L.366,.722 L.372,.668 L.332,.672 Z',
-      fill:'#22242A', stroke:'#9AA3AE', 'stroke-width':.005 });
-    t2d(g, 'rect', { x:.432, y:.640, width:.070, height:.016, rx:.007, fill:'#1A1C21', stroke:'#9AA3AE', 'stroke-width':.004 });
-    t2d(g, 'path', { d:'M.470,.700 L.560,.692 L.562,.720 L.532,.724 L.526,.772 L.502,.772 L.508,.724 L.472,.728 Z',
-      fill:'#26282E', stroke:'#9AA3AE', 'stroke-width':.005 });
-    t2d(g, 'rect', { x:.560, y:.700, width:.034, height:.016, rx:.006, fill:'#3C4048', stroke:'#9AA3AE', 'stroke-width':.003 });
+    /* 공구·소품 걸이 */
+    t2d(g, 'rect', { x:.330, y:.628, width:.100, height:.062, rx:.010, fill:'#2A2E34', stroke:'#9AA3AE', 'stroke-width':.005 });
+    t2d(g, 'rect', { x:.348, y:.644, width:.064, height:.010, rx:.004, fill:'#7FD8C6', opacity:.75 });
+    t2d(g, 'rect', { x:.470, y:.690, width:.090, height:.030, rx:.008, fill:'#25272D', stroke:'#9AA3AE', 'stroke-width':.005 });
+    t2d(g, 'circle', { cx:.515, cy:.705, r:.009, fill:'#D9C25A' });
+    t2d(g, 'rect', { x:.600, y:.520, width:.150, height:.120, rx:.014, fill:'#1B1F24', stroke:'#8A929C', 'stroke-width':.006 });
+    t2d(g, 'rect', { x:.614, y:.536, width:.122, height:.088, rx:.008, fill:'#3B4B5A' });
+    t2d(g, 'rect', { x:.760, y:.600, width:.070, height:.030, rx:.006, fill:'#2A2E34', stroke:'#8A929C', 'stroke-width':.004 });
     /* 야구 방망이 */
     t2d(g, 'path', { d:'M.700,.905 L.712,.900 L.790,.700 L.772,.694 Z', fill:'#26282E', stroke:'#9AA3AE', 'stroke-width':.005 });
     t2d(g, 'rect', { x:.694, y:.898, width:.026, height:.040, rx:.006, fill:'#EFE9DC', opacity:.8 });
